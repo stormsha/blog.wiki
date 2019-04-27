@@ -6,13 +6,13 @@
 git clone git@github.com:stormsha/blog.git
 ```
 
-**1. 切换到项目中**
+**1 . 切换到项目中**
 
 ```bash
 cd blog
 ```
 
-**2、切换到 online 分支**
+**2 . 切换到 online 分支**
 
 ```bash
 git checkout -b online  origin/online
@@ -22,30 +22,30 @@ git checkout -b online  origin/online
 
 建议在虚拟环境中安装依赖，虚拟环境的使用可以参考[Django个人博客开发三 | 创建虚拟环境](https://www.stormsha.com/article/2026/)，当然，你也可以直接在本地环境安装依赖。
 
-**1、不使用国内镜像**
+**1 . 不使用国内镜像**
 
 ```bash
-(venv) F:\\stormsha\\blog>pip install -r requirements.txt
+(venv) F:/stormsha/blog> pip install -r requirements.txt
 ```
 
-**2. 使用国内镜像**
+**2 . 使用国内镜像**
 
 ```bash
-(venv) F:\\stormsha\\blog>pip install -r requirements.txt -i http://pypi.douban.com/simple
+(venv) F:/stormsha/blog> pip install -r requirements.txt -i http://pypi.douban.com/simple
 ```
 
 ## Step03 执行数据库创建数据表
 
-**1、映射数据表**
+**1 . 映射数据表**
 
 ```bash
-(venv) F:\stormsha\blog> python manage.py makemigrations
+(venv) F:/stormsha/blog> python manage.py makemigrations
 ```
 
-**2、迁移数据表**
+**2 . 迁移数据表**
 
 ```bash
-(venv) F:\stormsha\blog> python manage.py migrate
+(venv) F:/stormsha/blog> python manage.py migrate
 ```
 
 **3、如果想快速看到项目效果可以直接导入数据库即可**
@@ -57,13 +57,13 @@ git checkout -b online  origin/online
 **1、建超级管理员用户**
 
 ```bash
-(venv) F:\stormsha\blog> python manage.py createsuperuser
+(venv) F:/stormsha/blog> python manage.py createsuperuser
 ```
 
 **2、运行程序**
 
 ```bash
-(venv) F:\stormsha\blog> python manage.py runserver
+(venv) F:/stormsha/blog> python manage.py runserver
 ```
 
 
