@@ -2,11 +2,11 @@
 
 ## Step01 拉取 master 分支到本地
 
-`git clone git@github.com:stormsha/blog.git`
+```git clone git@github.com:stormsha/blog.git```
 
 **1、切换到项目中**
 
-`cd blog`
+```cd blog```
 
 **2、切换到 online 分支**
 
