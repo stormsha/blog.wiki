@@ -7,3 +7,5 @@
 ## online分支
 是此博客在线运行项目，如果项目有新功能或者升级功能都会更新此分支，可以fork此分支便于实时发现更新升级
 
+[online分支：https://github.com/stormsha/blog/wiki/online](https://github.com/stormsha/blog/wiki/online)
+
