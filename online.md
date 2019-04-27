@@ -6,7 +6,7 @@
 git clone git@github.com:stormsha/blog.git
 ```
 
-**1、切换到项目中**
+**1. 切换到项目中**
 
 ```bash
 cd blog
@@ -25,13 +25,13 @@ git checkout -b online  origin/online
 **1、不使用国内镜像**
 
 ```bash
-(venv) F:\stormsha\blog>pip install -r requirements.txt
+(venv) F:\\stormsha\\blog>pip install -r requirements.txt
 ```
 
-**2、使用国内镜像**
+**2. 使用国内镜像**
 
 ```bash
-(venv) F:\stormsha\blog>pip install -r requirements.txt -i http://pypi.douban.com/simple
+(venv) F:\\stormsha\\blog>pip install -r requirements.txt -i http://pypi.douban.com/simple
 ```
 
 ## Step03 执行数据库创建数据表
