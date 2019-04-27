@@ -8,11 +8,15 @@ git clone git@github.com:stormsha/blog.git
 
 **1、切换到项目中**
 
-```cd blog```
+```bash
+cd blog
+```
 
 **2、切换到 online 分支**
 
-`git checkout -b online  origin/online `
+```bash
+git checkout -b online  origin/online
+```
 
 ## Step02 安装依赖
 
@@ -20,21 +24,29 @@ git clone git@github.com:stormsha/blog.git
 
 **1、不使用国内镜像**
 
-`(venv) F:\stormsha\blog>pip install -r requirements.txt`
+```bash
+(venv) F:\stormsha\blog>pip install -r requirements.txt
+```
 
 **2、使用国内镜像**
 
-`(venv) F:\stormsha\blog>pip install -r requirements.txt -i http://pypi.douban.com/simple`
+```bash
+(venv) F:\stormsha\blog>pip install -r requirements.txt -i http://pypi.douban.com/simple
+```
 
 ## Step03 执行数据库创建数据表
 
 **1、映射数据表**
 
-`(venv) F:\stormsha\blog> python manage.py makemigrations`
+```bash
+(venv) F:\stormsha\blog> python manage.py makemigrations
+```
 
 **2、迁移数据表**
 
-`(venv) F:\stormsha\blog> python manage.py migrate`
+```bash
+(venv) F:\stormsha\blog> python manage.py migrate
+```
 
 **3、如果想快速看到项目效果可以直接导入数据库即可**
 
@@ -44,11 +56,15 @@ git clone git@github.com:stormsha/blog.git
 
 **1、建超级管理员用户**
 
-`(venv) F:\stormsha\blog> python manage.py createsuperuser`
+```bash
+(venv) F:\stormsha\blog> python manage.py createsuperuser
+```
 
 **2、运行程序**
 
-`(venv) F:\stormsha\blog> python manage.py runserver`
+```bash
+(venv) F:\stormsha\blog> python manage.py runserver
+```
 
 
 ## 注意事项
