@@ -2,11 +2,19 @@
 
 ## Step01 拉取 master 分支到本地
 
-`git clone git@github.com:stormsha/blog.git`
+`
+
+git clone git@github.com:stormsha/blog.git
+
+`
 
 ## 切换到项目中
 
-`cd blog`
+`
+
+cd blog
+
+`
 
 ## 切换到 master 分支:
 
@@ -48,7 +56,10 @@
 
 ### 安装依赖出现问题
 根据报错去Python第三方包下载网站，下载未安装成功的Python包
+
 [Python依赖包下载](https://www.lfd.uci.edu/~gohlke/pythonlibs/)
+
+[Python官方包](https://www.python.org/getit/)
 
 
 
