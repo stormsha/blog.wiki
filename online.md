@@ -9,7 +9,7 @@
 `cd blog`
 
 **2、切换到 online 分支**
-git checkout -b online  origin/online 
+`git checkout -b online  origin/online `
 
 ## Step02 安装依赖
 
