@@ -68,3 +68,5 @@ cd blog
 根据报错去Python第三方包下载网站，下载未安装成功的Python包
 
 [Python依赖包下载](https://www.lfd.uci.edu/~gohlke/pythonlibs/)、[Python官方包](https://www.python.org/getit/)
+
+<br>
