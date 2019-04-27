@@ -48,19 +48,19 @@ git checkout -b online  origin/online
 (venv) F:/stormsha/blog> python manage.py migrate
 ```
 
-**3、如果想快速看到项目效果可以直接导入数据库即可**
+**3. 如果想快速看到项目效果可以直接导入数据库即可**
 
 在项目根目录下有一个`blog.sql`数据库文件，可以选择直接在本地创建一个同名数据库，直接运行此数据库文件即可
 
 ## Step04 运行博客
 
-**1、建超级管理员用户**
+**1. 建超级管理员用户**
 
 ```bash
 (venv) F:/stormsha/blog> python manage.py createsuperuser
 ```
 
-**2、运行程序**
+**2. 运行程序**
 
 ```bash
 (venv) F:/stormsha/blog> python manage.py runserver
@@ -69,7 +69,7 @@ git checkout -b online  origin/online
 
 ## 注意事项
 
-**1、安装依赖出现问题**
+**1. 安装依赖出现问题**
 
 根据报错去Python第三方包下载网站，下载未安装成功的Python包
 
