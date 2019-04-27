@@ -1,6 +1,6 @@
-# master 分支运行指导
+# online 分支运行指导
 
-## Step01 拉取 master 分支到本地
+## Step01 拉取 online 分支到本地
 
 ```bash
 git clone git@github.com:stormsha/blog.git
